@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helper to make containers look nice in the sample */
+.container { max-width: 1200px; }
